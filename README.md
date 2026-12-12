@@ -15,7 +15,9 @@ src/
     report.ts        printRunSummary(): a short summary in the terminal
   experiments/       one script per experiment; each reads like a short story
     00-hello.ts      first call: checks the setup
-results/             raw data of every run (evidence for FINDINGS.md)
+    01-tokens.ts     tokens for the same content in English, Romanian, JSON and code
+    samples/         input texts for the experiments (data kept apart from logic)
+results/<experiment>/ raw data of every run, one JSON file per run (evidence for FINDINGS.md)
 ```
 
 Rule: `experiments/` → `lib/` → SDK. Experiments never call the SDK directly, and `lib/` never imports from
@@ -29,5 +31,6 @@ Requires Node 24 (it runs TypeScript files directly).
 npm install
 cp .env.example .env    # then add your API key, or use `ant auth login`
 npm run hello
+npm run tokens
 npm run typecheck
 ```

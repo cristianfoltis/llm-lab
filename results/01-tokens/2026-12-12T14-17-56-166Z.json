@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-12T14:17:56.164Z",
+  "models": [
+    "claude-haiku-5-5",
+    "claude-sonnet-5-5"
+  ],
+  "overheads": [
+    8,
+    8
+  ],
+  "rows": [
+    {
+      "sample": "English paragraph",
+      "characters": 371,
+      "words": 63,
+      "tokens claude-haiku-5-5": 117,
+      "tokens claude-sonnet-5-5": 117,
+      "characters per token": 3.17,
+      "tokens per word": 1.86
+    },
+    {
+      "sample": "Romanian paragraph",
+      "characters": 425,
+      "words": 69,
+      "tokens claude-haiku-5-5": 186,
+      "tokens claude-sonnet-5-5": 186,
+      "characters per token": 2.28,
+      "tokens per word": 2.7
+    },
+    {
+      "sample": "Romanian, no diacritics",
+      "characters": 425,
+      "words": 69,
+      "tokens claude-haiku-5-5": 183,
+      "tokens claude-sonnet-5-5": 183,
+      "characters per token": 2.32,
+      "tokens per word": 2.65
+    },
+    {
+      "sample": "JSON invoice (pretty)",
+      "characters": 544,
+      "words": null,
+      "tokens claude-haiku-5-5": 269,
+      "tokens claude-sonnet-5-5": 269,
+      "characters per token": 2.02,
+      "tokens per word": null
+    },
+    {
+      "sample": "JSON invoice (minified)",
+      "characters": 383,
+      "words": null,
+      "tokens claude-haiku-5-5": 193,
+      "tokens claude-sonnet-5-5": 193,
+      "characters per token": 1.98,
+      "tokens per word": null
+    },
+    {
+      "sample": "TypeScript code",
+      "characters": 239,
+      "words": null,
+      "tokens claude-haiku-5-5": 99,
+      "tokens claude-sonnet-5-5": 99,
+      "characters per token": 2.41,
+      "tokens per word": null
+    }
+  ],
+  "samples": [
+    {
+      "name": "English paragraph",
+      "kind": "prose",
+      "text": "Regular maintenance keeps a car safe and reliable. Change the engine oil and the oil filter every 15,000 kilometres or once a year, whichever comes first. Check the tyre pressure every month and before long trips. Replace the brake pads when they are thinner than three millimetres. Keep every invoice: a complete service history helps you sell the car at a better price."
+    },
+    {
+      "name": "Romanian paragraph",
+      "kind": "prose",
+      "text": "Întreținerea regulată păstrează mașina sigură și fiabilă. Schimbă uleiul de motor și filtrul de ulei la fiecare 15.000 de kilometri sau o dată pe an, oricare survine primul. Verifică presiunea în anvelope în fiecare lună și înainte de drumurile lungi. Înlocuiește plăcuțele de frână când sunt mai subțiri de trei milimetri. Păstrează toate facturile: un istoric complet de service te ajută să vinzi mașina la un preț mai bun."
+    },
+    {
+      "name": "Romanian, no diacritics",
+      "kind": "prose",
+      "text": "Intretinerea regulata pastreaza masina sigura si fiabila. Schimba uleiul de motor si filtrul de ulei la fiecare 15.000 de kilometri sau o data pe an, oricare survine primul. Verifica presiunea in anvelope in fiecare luna si inainte de drumurile lungi. Inlocuieste placutele de frana cand sunt mai subtiri de trei milimetri. Pastreaza toate facturile: un istoric complet de service te ajuta sa vinzi masina la un pret mai bun."
+    },
+    {
+      "name": "JSON invoice (pretty)",
+      "kind": "data",
+      "text": "{\n  \"invoiceNumber\": \"SRV-2026-0142\",\n  \"date\": \"2026-11-28\",\n  \"garage\": \"AutoService Cluj\",\n  \"vehicle\": {\n    \"make\": \"Skoda\",\n    \"model\": \"Octavia\",\n    \"year\": 2019,\n    \"mileageKm\": 98450\n  },\n  \"items\": [\n    {\n      \"description\": \"Engine oil 5W-30, 4.5 L\",\n      \"quantity\": 1,\n      \"unitPrice\": 210\n    },\n    {\n      \"description\": \"Oil filter\",\n      \"quantity\": 1,\n      \"unitPrice\": 45.5\n    },\n    {\n      \"description\": \"Labour\",\n      \"quantity\": 1.5,\n      \"unitPrice\": 120\n    }\n  ],\n  \"currency\": \"RON\",\n  \"total\": 435.5\n}"
+    },
+    {
+      "name": "JSON invoice (minified)",
+      "kind": "data",
+      "text": "{\"invoiceNumber\":\"SRV-2026-0142\",\"date\":\"2026-11-28\",\"garage\":\"AutoService Cluj\",\"vehicle\":{\"make\":\"Skoda\",\"model\":\"Octavia\",\"year\":2019,\"mileageKm\":98450},\"items\":[{\"description\":\"Engine oil 5W-30, 4.5 L\",\"quantity\":1,\"unitPrice\":210},{\"description\":\"Oil filter\",\"quantity\":1,\"unitPrice\":45.5},{\"description\":\"Labour\",\"quantity\":1.5,\"unitPrice\":120}],\"currency\":\"RON\",\"total\":435.5}"
+    },
+    {
+      "name": "TypeScript code",
+      "kind": "data",
+      "text": "export interface InvoiceItem {\n  description: string;\n  quantity: number;\n  unitPrice: number;\n}\n\nexport function invoiceTotal(items: InvoiceItem[]): number {\n  return items.reduce((sum, item) => sum + item.quantity * item.unitPrice, 0);\n}"
+    }
+  ]
+}

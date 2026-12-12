@@ -4,6 +4,7 @@
   "description": "Chapter 1 experiments: tokens, variability, latency, cost, embeddings",
   "scripts": {
     "hello": "node --env-file-if-exists=.env src/experiments/00-hello.ts",
+    "tokens": "node --env-file-if-exists=.env src/experiments/01-tokens.ts",
     "typecheck": "tsc"
   },
   "type": "module",
