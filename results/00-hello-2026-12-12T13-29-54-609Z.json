@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-12T13:29:54.608Z",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "prompt": "In two sentences: what is a token in a large language model?",
+  "countedInputTokens": 24,
+  "answer": "A token is a chunk of text, such as a whole word, a piece of a word, or a punctuation mark, that a large language model treats as its basic unit of input and output. Text is split into these tokens before the model processes it, and the model generates responses one token at a time.",
+  "stopReason": "end_turn",
+  "usage": {
+    "input_tokens": 24,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 82,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "seconds": 0.97
+}

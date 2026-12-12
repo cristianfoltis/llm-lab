@@ -1,0 +1,18 @@
+{
+  "name": "llm-lab",
+  "version": "0.1.0",
+  "description": "Chapter 1 experiments: tokens, variability, latency, cost, embeddings",
+  "scripts": {
+    "hello": "node --env-file-if-exists=.env src/experiments/00-hello.ts",
+    "typecheck": "tsc"
+  },
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  },
+  "private": true
+}
